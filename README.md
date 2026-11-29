@@ -9,7 +9,7 @@
 
 ---
 
-Каталог сериалов и фильмов Amediateka в виде одного HTML-файла: постеры, жанры, страны, годы, сезоны и рейтинги Amediateka, IMDb и Кинопоиска. Данные снимаются с публичного API Amediateka. Автообновление — локальная задача Windows Task Scheduler: ежедневная проверка, фактическое обновление один раз в месяц.
+Каталог сериалов и фильмов Amediateka в виде одного HTML-файла: постеры, жанры, страны, годы, сезоны и рейтинги Amediateka, IMDb и Кинопоиска. Данные снимаются с публичного API Amediateka. Обновление — вручную: `fetch` → `build` → `deploy`.
 
 - **Два варианта** — статический HTML со строками и версия со встроенным JSON.
 - **Новое за месяц** — лента новинок и бейджи на постерах; новинка определяется по дате публикации на платформе (30 дней).
@@ -31,11 +31,14 @@ npm run monthly
 
 Открыть `dist/amediateka_catalog.html` или `dist/amediateka_catalog_json.html`. Зависимостей нет, `npm install` не нужен.
 
-Для автообновления раз в месяц зарегистрировать задачу:
+Обновить и выложить сайт:
 
 ```powershell
-powershell -ExecutionPolicy Bypass -File scripts/install-task.ps1
+powershell -ExecutionPolicy Bypass -File scripts/monthly.ps1 -Force
+powershell -ExecutionPolicy Bypass -File scripts/deploy.ps1
 ```
+
+Живая версия: **https://amediateka.135.106.192.125.nip.io/**
 
 ## Скриншоты
 
@@ -55,11 +58,11 @@ powershell -ExecutionPolicy Bypass -File scripts/install-task.ps1
 | UI | HTML, CSS, vanilla JS |
 | Сборка | Node.js 22, ESM, без зависимостей |
 | Данные | JSON + публичный API Amediateka |
-| Автоматизация | Windows Task Scheduler, локальный запуск |
+| Автоматизация | вручную: PowerShell + Node |
 
 ## Статус
 
-**v1.2.0** — 633 тайтла: 382 сериала и 251 фильм, 34 страны, светлая тема по умолчанию, локальное автообновление раз в месяц.
+**v1.2.2** — 638 тайтлов: 384 сериала и 254 фильма, 33 страны, светлая тема по умолчанию, обновление вручную.
 
 ## Лицензия
 

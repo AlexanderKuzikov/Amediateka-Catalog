@@ -7,7 +7,6 @@
 - build: `node scripts/build.mjs` — собирает оба HTML из `data/catalog.json` и `src/template.html`
 - monthly: `npm run monthly` — fetch + build
 - force monthly: `powershell -ExecutionPolicy Bypass -File scripts/monthly.ps1 -Force`
-- install task: `powershell -ExecutionPolicy Bypass -File scripts/install-task.ps1` — ежедневная проверка, обновление раз в месяц
 - verify: открыть `dist/amediateka_catalog.html` и `dist/amediateka_catalog_json.html`
 - deploy: `powershell -ExecutionPolicy Bypass -File scripts/deploy.ps1` — заливает `dist/amediateka_catalog.html` на Sat, проверяет 200
   - сайт: https://amediateka.135.106.192.125.nip.io/
@@ -33,12 +32,11 @@
 - `scripts/fetch.mjs` — сбор данных по сериалам и фильмам (list + detail, страны, рейтинги, длительность, постеры)
 - `scripts/build.mjs` — генерация `dist/*.html`
 - `src/template.html` — общий шаблон UI
-- `data/catalog.json` — снимок данных: 382 сериала и 251 фильм, поля `kind`, `duration`, `originalTitle`
+- `data/catalog.json` — снимок данных: 384 сериала и 254 фильма, поля `kind`, `duration`, `originalTitle`
 - `dist/amediateka_catalog.html` — статический каталог
 - `dist/amediateka_catalog_json.html` — каталог с JSON внутри HTML
-- `scripts/monthly.ps1` — ежемесячное обновление с проверкой даты снимка
+- `scripts/monthly.ps1` — ручное обновление с проверкой даты снимка
 - `scripts/deploy.ps1` — деплой `dist` на VPS sat (135.106.192.125)
-- `scripts/install-task.ps1` — регистрация задачи в Windows Task Scheduler
 - `legacy/` — старый PowerShell-конвейер v1–v3, только история, не использовать
 
 ## Do NOT touch
