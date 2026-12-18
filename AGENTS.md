@@ -32,7 +32,7 @@
 - `scripts/fetch.mjs` — сбор данных по сериалам и фильмам (list + detail, страны, рейтинги, длительность, постеры)
 - `scripts/build.mjs` — генерация `dist/*.html`
 - `src/template.html` — общий шаблон UI
-- `data/catalog.json` — снимок данных: 384 сериала и 254 фильма, поля `kind`, `duration`, `originalTitle`
+- `data/catalog.json` — снимок данных: 374 сериала и 254 фильма, поля `kind`, `duration`, `originalTitle`
 - `dist/amediateka_catalog.html` — статический каталог
 - `dist/amediateka_catalog_json.html` — каталог с JSON внутри HTML
 - `scripts/monthly.ps1` — ручное обновление с проверкой даты снимка
