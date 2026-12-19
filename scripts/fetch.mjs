@@ -1,4 +1,5 @@
 import fs from 'node:fs/promises';
+import { enrichImdb } from './imdb.mjs';
 
 const BASE = 'https://api.amediateka.tech/gateway/v1/cms/content/';
 const SITE = 'https://www.amediateka.ru';
@@ -181,6 +182,8 @@ const items = await pool(list, 24, async s => {
     countries,
     am: src.ratingAmediateka ? String(src.ratingAmediateka) : null,
     imdb: src.ratingImdb ? String(src.ratingImdb) : null,
+    imdbSource: src.ratingImdb ? 'amediateka' : null,
+    imdbId: null,
     kp: src.ratingKinopoisk ? String(src.ratingKinopoisk) : null,
     desc: clean(src.shortDescription || s.shortDescription),
     poster: poster ? poster.url : null,
@@ -188,6 +191,8 @@ const items = await pool(list, 24, async s => {
     addedAt
   };
 });
+
+await enrichImdb(items);
 
 items.sort((a, b) => a.kind === b.kind ? a.id - b.id : a.kind.localeCompare(b.kind));
 

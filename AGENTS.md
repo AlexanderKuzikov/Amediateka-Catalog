@@ -3,7 +3,7 @@
 ## Commands
 
 - install: не требуется, зависимостей нет
-- fetch: `node scripts/fetch.mjs` — тянет список и детали с API, пишет `data/catalog.json`
+- fetch: `node scripts/fetch.mjs` — тянет список и детали с API, дозаполняет пропуски IMDb, пишет `data/catalog.json`
 - build: `node scripts/build.mjs` — собирает оба HTML из `data/catalog.json` и `src/template.html`
 - monthly: `npm run monthly` — fetch + build
 - force monthly: `powershell -ExecutionPolicy Bypass -File scripts/monthly.ps1 -Force`
@@ -21,6 +21,7 @@
 - Шаблон один: `src/template.html`, маркеры `{{...}}` подставляет `scripts/build.mjs`.
 - Два варианта вывода: статические строки и встроенный JSON (`#catalog-data`).
 - Сортировка IMDb/КП: при отсутствии рейтинга используется AM (Amediateka).
+- IMDb: основной источник — `ratingImdb` Amediateka; пропуски заполняет `scripts/imdb.mjs` через suggestion-API (IMDb ID) и официальный `title.ratings.tsv.gz`. Кэш — `data/imdb-cache.json`, ручные привязки — `data/imdb-overrides.json`; `imdbSource` = `amediateka` | `imdb` | `none`.
 - Типы: `kind` = `series` | `movie`; фильтруются переключателем, длительность фильма — в минутах.
 - `originalTitle` показывается под русским названием, если отличается; поиск идёт по обоим.
 - Тема по умолчанию светлая; переключение хранится в localStorage.
@@ -30,9 +31,12 @@
 ## Structure
 
 - `scripts/fetch.mjs` — сбор данных по сериалам и фильмам (list + detail, страны, рейтинги, длительность, постеры)
+- `scripts/imdb.mjs` — IMDb fallback: поиск IMDb ID, официальный датасет рейтингов, кэш, overrides
 - `scripts/build.mjs` — генерация `dist/*.html`
 - `src/template.html` — общий шаблон UI
-- `data/catalog.json` — снимок данных: 374 сериала и 254 фильма, поля `kind`, `duration`, `originalTitle`
+- `data/catalog.json` — снимок данных: 374 сериала и 254 фильма, поля `kind`, `duration`, `originalTitle`, `imdbSource`
+- `data/imdb-cache.json` — кэш IMDb ID, рейтингов и голосов
+- `data/imdb-overrides.json` — ручные привязки IMDb ID для спорных совпадений
 - `dist/amediateka_catalog.html` — статический каталог
 - `dist/amediateka_catalog_json.html` — каталог с JSON внутри HTML
 - `scripts/monthly.ps1` — ручное обновление с проверкой даты снимка
@@ -43,7 +47,7 @@
 
 - `dist/` руками — только через сборку.
 - Секреты не требуются; ключи и токены не добавлять.
-- Рейтинги IMDb/Кинопоиска не выдумывать и не скрапить сомнительными источниками.
+- Рейтинги IMDb/Кинопоиска не выдумывать; IMDb-дозаполнение — только официальный датасет и suggestion-API, без парсинга HTML IMDb.
 
 ## Documentation rules
 
