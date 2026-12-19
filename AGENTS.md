@@ -34,7 +34,7 @@
 - `scripts/imdb.mjs` — IMDb fallback: поиск IMDb ID, официальный датасет рейтингов, кэш, overrides
 - `scripts/build.mjs` — генерация `dist/*.html`
 - `src/template.html` — общий шаблон UI
-- `data/catalog.json` — снимок данных: 374 сериала и 254 фильма, поля `kind`, `duration`, `originalTitle`, `imdbSource`
+- `data/catalog.json` — снимок данных: 374 сериала и 254 фильма, поля `kind`, `duration`, `originalTitle`, `fullDesc`, `cast`, `directors`, `writers`, `studios`, `age`, `episodes`, `amVotes`, `audio`, `subs`, `fact`, `imdbSource`
 - `data/imdb-cache.json` — кэш IMDb ID, рейтингов и голосов
 - `data/imdb-overrides.json` — ручные привязки IMDb ID для спорных совпадений
 - `dist/amediateka_catalog.html` — статический каталог

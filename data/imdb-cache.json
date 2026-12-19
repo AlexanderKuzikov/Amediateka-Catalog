@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-19T05:16:18.092Z",
+  "updatedAt": "2026-12-19T06:09:50.940Z",
   "items": {
     "movie:9368": {
       "status": "ok",
@@ -20,7 +20,7 @@
       "itemYear": 2003,
       "rating": "7.4",
       "votes": "55364",
-      "ratingUpdatedAt": "2026-12-19T05:16:18.092Z"
+      "ratingUpdatedAt": "2026-12-19T06:09:50.940Z"
     },
     "movie:9392": {
       "status": "not_found",
@@ -58,7 +58,7 @@
       "itemYear": 2016,
       "rating": "6.5",
       "votes": "53",
-      "ratingUpdatedAt": "2026-12-19T05:16:18.092Z"
+      "ratingUpdatedAt": "2026-12-19T06:09:50.940Z"
     },
     "movie:9934": {
       "status": "not_found",
@@ -87,7 +87,7 @@
       "itemYear": 2010,
       "rating": "7.0",
       "votes": "216",
-      "ratingUpdatedAt": "2026-12-19T05:16:18.092Z"
+      "ratingUpdatedAt": "2026-12-19T06:09:50.940Z"
     },
     "movie:10060": {
       "status": "ok",
@@ -107,7 +107,7 @@
       "itemYear": 2018,
       "rating": "7.3",
       "votes": "648",
-      "ratingUpdatedAt": "2026-12-19T05:16:18.092Z"
+      "ratingUpdatedAt": "2026-12-19T06:09:50.940Z"
     },
     "movie:22432": {
       "status": "not_found",
@@ -136,7 +136,7 @@
       "itemYear": 2020,
       "rating": "6.9",
       "votes": "3074",
-      "ratingUpdatedAt": "2026-12-19T05:16:18.092Z"
+      "ratingUpdatedAt": "2026-12-19T06:09:50.940Z"
     },
     "movie:26332": {
       "status": "ok",
@@ -156,7 +156,7 @@
       "itemYear": 2020,
       "rating": "7.2",
       "votes": "306",
-      "ratingUpdatedAt": "2026-12-19T05:16:18.092Z"
+      "ratingUpdatedAt": "2026-12-19T06:09:50.940Z"
     },
     "movie:57626": {
       "status": "ok",
@@ -176,7 +176,7 @@
       "itemYear": 2024,
       "rating": "6.7",
       "votes": "487",
-      "ratingUpdatedAt": "2026-12-19T05:16:18.092Z"
+      "ratingUpdatedAt": "2026-12-19T06:09:50.940Z"
     },
     "movie:57628": {
       "status": "ok",
@@ -196,7 +196,7 @@
       "itemYear": 2024,
       "rating": "8.0",
       "votes": "508",
-      "ratingUpdatedAt": "2026-12-19T05:16:18.092Z"
+      "ratingUpdatedAt": "2026-12-19T06:09:50.940Z"
     },
     "movie:58160": {
       "status": "ok",
@@ -216,7 +216,7 @@
       "itemYear": 2004,
       "rating": "6.7",
       "votes": "269193",
-      "ratingUpdatedAt": "2026-12-19T05:16:18.092Z"
+      "ratingUpdatedAt": "2026-12-19T06:09:50.940Z"
     },
     "movie:58196": {
       "status": "ok",
@@ -236,7 +236,7 @@
       "itemYear": 2001,
       "rating": "6.6",
       "votes": "86507",
-      "ratingUpdatedAt": "2026-12-19T05:16:18.092Z"
+      "ratingUpdatedAt": "2026-12-19T06:09:50.940Z"
     },
     "movie:59034": {
       "status": "ok",
@@ -256,7 +256,7 @@
       "itemYear": 2024,
       "rating": "6.4",
       "votes": "1883",
-      "ratingUpdatedAt": "2026-12-19T05:16:18.092Z"
+      "ratingUpdatedAt": "2026-12-19T06:09:50.940Z"
     },
     "movie:59036": {
       "status": "not_found",
@@ -285,7 +285,7 @@
       "itemYear": 2015,
       "rating": "6.5",
       "votes": "86890",
-      "ratingUpdatedAt": "2026-12-19T05:16:18.092Z"
+      "ratingUpdatedAt": "2026-12-19T06:09:50.940Z"
     },
     "movie:60161": {
       "status": "ok",
@@ -305,7 +305,7 @@
       "itemYear": 2015,
       "rating": "5.8",
       "votes": "9210",
-      "ratingUpdatedAt": "2026-12-19T05:16:18.092Z"
+      "ratingUpdatedAt": "2026-12-19T06:09:50.940Z"
     },
     "movie:60163": {
       "status": "ok",
@@ -325,7 +325,7 @@
       "itemYear": 2023,
       "rating": "5.5",
       "votes": "5722",
-      "ratingUpdatedAt": "2026-12-19T05:16:18.092Z"
+      "ratingUpdatedAt": "2026-12-19T06:09:50.940Z"
     },
     "movie:60165": {
       "status": "ok",
@@ -345,7 +345,7 @@
       "itemYear": 2023,
       "rating": "6.7",
       "votes": "10293",
-      "ratingUpdatedAt": "2026-12-19T05:16:18.092Z"
+      "ratingUpdatedAt": "2026-12-19T06:09:50.940Z"
     },
     "movie:60167": {
       "status": "ok",
@@ -365,7 +365,7 @@
       "itemYear": 2013,
       "rating": "7.2",
       "votes": "124947",
-      "ratingUpdatedAt": "2026-12-19T05:16:18.092Z"
+      "ratingUpdatedAt": "2026-12-19T06:09:50.940Z"
     },
     "movie:60169": {
       "status": "ok",
@@ -385,7 +385,7 @@
       "itemYear": 2019,
       "rating": "6.4",
       "votes": "1074",
-      "ratingUpdatedAt": "2026-12-19T05:16:18.092Z"
+      "ratingUpdatedAt": "2026-12-19T06:09:50.940Z"
     },
     "movie:60171": {
       "status": "ok",
@@ -405,7 +405,7 @@
       "itemYear": 2015,
       "rating": "6.0",
       "votes": "10830",
-      "ratingUpdatedAt": "2026-12-19T05:16:18.092Z"
+      "ratingUpdatedAt": "2026-12-19T06:09:50.940Z"
     },
     "movie:60173": {
       "status": "ok",
@@ -425,7 +425,7 @@
       "itemYear": 2015,
       "rating": "6.8",
       "votes": "70853",
-      "ratingUpdatedAt": "2026-12-19T05:16:18.092Z"
+      "ratingUpdatedAt": "2026-12-19T06:09:50.940Z"
     },
     "movie:60175": {
       "status": "ok",
@@ -445,7 +445,7 @@
       "itemYear": 2016,
       "rating": "7.2",
       "votes": "137508",
-      "ratingUpdatedAt": "2026-12-19T05:16:18.092Z"
+      "ratingUpdatedAt": "2026-12-19T06:09:50.940Z"
     },
     "movie:60177": {
       "status": "ok",
@@ -465,7 +465,7 @@
       "itemYear": 2016,
       "rating": "8.1",
       "votes": "706296",
-      "ratingUpdatedAt": "2026-12-19T05:16:18.092Z"
+      "ratingUpdatedAt": "2026-12-19T06:09:50.940Z"
     },
     "movie:60179": {
       "status": "ok",
@@ -485,7 +485,7 @@
       "itemYear": 2021,
       "rating": "6.9",
       "votes": "107720",
-      "ratingUpdatedAt": "2026-12-19T05:16:18.092Z"
+      "ratingUpdatedAt": "2026-12-19T06:09:50.940Z"
     },
     "movie:60181": {
       "status": "ok",
@@ -505,7 +505,7 @@
       "itemYear": 2018,
       "rating": "7.0",
       "votes": "54310",
-      "ratingUpdatedAt": "2026-12-19T05:16:18.092Z"
+      "ratingUpdatedAt": "2026-12-19T06:09:50.940Z"
     },
     "movie:60183": {
       "status": "ok",
@@ -525,7 +525,7 @@
       "itemYear": 2022,
       "rating": "7.4",
       "votes": "113277",
-      "ratingUpdatedAt": "2026-12-19T05:16:18.092Z"
+      "ratingUpdatedAt": "2026-12-19T06:09:50.940Z"
     },
     "movie:60185": {
       "status": "ok",
@@ -557,7 +557,7 @@
       "resolvedBy": "votes",
       "rating": "4.8",
       "votes": "48385",
-      "ratingUpdatedAt": "2026-12-19T05:16:18.092Z"
+      "ratingUpdatedAt": "2026-12-19T06:09:50.940Z"
     },
     "movie:60187": {
       "status": "ok",
@@ -577,7 +577,7 @@
       "itemYear": 2023,
       "rating": "6.0",
       "votes": "10581",
-      "ratingUpdatedAt": "2026-12-19T05:16:18.092Z"
+      "ratingUpdatedAt": "2026-12-19T06:09:50.940Z"
     },
     "movie:60191": {
       "status": "ok",
@@ -597,7 +597,7 @@
       "itemYear": 2015,
       "rating": "6.8",
       "votes": "205559",
-      "ratingUpdatedAt": "2026-12-19T05:16:18.092Z"
+      "ratingUpdatedAt": "2026-12-19T06:09:50.940Z"
     },
     "movie:60193": {
       "status": "ok",
@@ -617,7 +617,7 @@
       "itemYear": 2015,
       "rating": "5.7",
       "votes": "70552",
-      "ratingUpdatedAt": "2026-12-19T05:16:18.092Z"
+      "ratingUpdatedAt": "2026-12-19T06:09:50.940Z"
     },
     "movie:63596": {
       "status": "not_found",
@@ -673,7 +673,7 @@
       "itemYear": 2005,
       "rating": "7.2",
       "votes": "7114",
-      "ratingUpdatedAt": "2026-12-19T05:16:18.092Z"
+      "ratingUpdatedAt": "2026-12-19T06:09:50.940Z"
     },
     "series:27023": {
       "status": "ok",
@@ -693,7 +693,7 @@
       "itemYear": 2021,
       "rating": "6.9",
       "votes": "372",
-      "ratingUpdatedAt": "2026-12-19T05:16:18.092Z"
+      "ratingUpdatedAt": "2026-12-19T06:09:50.940Z"
     },
     "series:31640": {
       "status": "ok",
@@ -713,7 +713,7 @@
       "itemYear": 2022,
       "rating": "7.2",
       "votes": "1978",
-      "ratingUpdatedAt": "2026-12-19T05:16:18.092Z"
+      "ratingUpdatedAt": "2026-12-19T06:09:50.940Z"
     },
     "series:32460": {
       "status": "ok",
@@ -723,7 +723,7 @@
       "type": "TV series",
       "query": "override",
       "resolvedBy": "override",
-      "checkedAt": "2026-12-19T05:16:15.988Z",
+      "checkedAt": "2026-12-19T06:09:48.744Z",
       "kind": "series",
       "id": 32460,
       "title": "Абсолютное зло",
@@ -731,7 +731,7 @@
       "itemYear": 2023,
       "rating": "7.6",
       "votes": "3260",
-      "ratingUpdatedAt": "2026-12-19T05:16:18.092Z"
+      "ratingUpdatedAt": "2026-12-19T06:09:50.940Z"
     },
     "series:34155": {
       "status": "ok",
@@ -751,7 +751,7 @@
       "itemYear": 2024,
       "rating": "4.9",
       "votes": "10",
-      "ratingUpdatedAt": "2026-12-19T05:16:18.092Z"
+      "ratingUpdatedAt": "2026-12-19T06:09:50.940Z"
     },
     "series:34790": {
       "status": "ok",
@@ -783,7 +783,7 @@
       "resolvedBy": "votes",
       "rating": "6.3",
       "votes": "3147",
-      "ratingUpdatedAt": "2026-12-19T05:16:18.092Z"
+      "ratingUpdatedAt": "2026-12-19T06:09:50.940Z"
     },
     "series:34829": {
       "status": "ok",
@@ -803,7 +803,7 @@
       "itemYear": 2021,
       "rating": "8.0",
       "votes": "377",
-      "ratingUpdatedAt": "2026-12-19T05:16:18.092Z"
+      "ratingUpdatedAt": "2026-12-19T06:09:50.940Z"
     },
     "series:39468": {
       "status": "ok",
@@ -823,7 +823,7 @@
       "itemYear": 2024,
       "rating": "6.5",
       "votes": "126",
-      "ratingUpdatedAt": "2026-12-19T05:16:18.092Z"
+      "ratingUpdatedAt": "2026-12-19T06:09:50.940Z"
     },
     "series:39604": {
       "status": "ok",
@@ -843,7 +843,7 @@
       "itemYear": 2025,
       "rating": "5.9",
       "votes": "282",
-      "ratingUpdatedAt": "2026-12-19T05:16:18.092Z"
+      "ratingUpdatedAt": "2026-12-19T06:09:50.940Z"
     },
     "series:39627": {
       "status": "ok",
@@ -863,7 +863,7 @@
       "itemYear": 2025,
       "rating": "6.8",
       "votes": "246",
-      "ratingUpdatedAt": "2026-12-19T05:16:18.092Z"
+      "ratingUpdatedAt": "2026-12-19T06:09:50.940Z"
     },
     "series:39641": {
       "status": "ok",
@@ -883,7 +883,7 @@
       "itemYear": 2023,
       "rating": "6.6",
       "votes": "467",
-      "ratingUpdatedAt": "2026-12-19T05:16:18.092Z"
+      "ratingUpdatedAt": "2026-12-19T06:09:50.940Z"
     },
     "series:40225": {
       "status": "ok",
@@ -903,7 +903,7 @@
       "itemYear": 2025,
       "rating": "6.8",
       "votes": "2065",
-      "ratingUpdatedAt": "2026-12-19T05:16:18.092Z"
+      "ratingUpdatedAt": "2026-12-19T06:09:50.940Z"
     },
     "series:40291": {
       "status": "ok",
@@ -923,7 +923,7 @@
       "itemYear": 2025,
       "rating": "6.8",
       "votes": "2486",
-      "ratingUpdatedAt": "2026-12-19T05:16:18.092Z"
+      "ratingUpdatedAt": "2026-12-19T06:09:50.940Z"
     },
     "series:40299": {
       "status": "ok",
@@ -955,7 +955,7 @@
       "resolvedBy": "votes",
       "rating": "7.6",
       "votes": "3253",
-      "ratingUpdatedAt": "2026-12-19T05:16:18.092Z"
+      "ratingUpdatedAt": "2026-12-19T06:09:50.940Z"
     },
     "series:40414": {
       "status": "ok",
@@ -975,7 +975,7 @@
       "itemYear": 2025,
       "rating": "6.3",
       "votes": "198",
-      "ratingUpdatedAt": "2026-12-19T05:16:18.092Z"
+      "ratingUpdatedAt": "2026-12-19T06:09:50.940Z"
     },
     "series:40429": {
       "status": "ok",
@@ -995,7 +995,7 @@
       "itemYear": 2025,
       "rating": "6.5",
       "votes": "3073",
-      "ratingUpdatedAt": "2026-12-19T05:16:18.092Z"
+      "ratingUpdatedAt": "2026-12-19T06:09:50.940Z"
     },
     "series:40821": {
       "status": "not_found",
@@ -1042,7 +1042,7 @@
       "itemYear": 2024,
       "rating": "8.2",
       "votes": "7",
-      "ratingUpdatedAt": "2026-12-19T05:16:18.092Z"
+      "ratingUpdatedAt": "2026-12-19T06:09:50.940Z"
     },
     "series:41135": {
       "status": "ok",
@@ -1062,7 +1062,7 @@
       "itemYear": 2025,
       "rating": "6.5",
       "votes": "3170",
-      "ratingUpdatedAt": "2026-12-19T05:16:18.092Z"
+      "ratingUpdatedAt": "2026-12-19T06:09:50.940Z"
     },
     "series:47107": {
       "status": "ok",
@@ -1082,7 +1082,7 @@
       "itemYear": 2025,
       "rating": "6.5",
       "votes": "3680",
-      "ratingUpdatedAt": "2026-12-19T05:16:18.092Z"
+      "ratingUpdatedAt": "2026-12-19T06:09:50.940Z"
     },
     "series:47115": {
       "status": "ok",
@@ -1102,7 +1102,7 @@
       "itemYear": 2025,
       "rating": "5.9",
       "votes": "1352",
-      "ratingUpdatedAt": "2026-12-19T05:16:18.092Z"
+      "ratingUpdatedAt": "2026-12-19T06:09:50.940Z"
     },
     "series:47261": {
       "status": "ok",
@@ -1122,7 +1122,7 @@
       "itemYear": 2025,
       "rating": "7.2",
       "votes": "942",
-      "ratingUpdatedAt": "2026-12-19T05:16:18.092Z"
+      "ratingUpdatedAt": "2026-12-19T06:09:50.940Z"
     },
     "series:47302": {
       "status": "ok",
@@ -1142,7 +1142,7 @@
       "itemYear": 2025,
       "rating": "6.3",
       "votes": "3023",
-      "ratingUpdatedAt": "2026-12-19T05:16:18.092Z"
+      "ratingUpdatedAt": "2026-12-19T06:09:50.940Z"
     },
     "series:47398": {
       "status": "ok",
@@ -1162,7 +1162,7 @@
       "itemYear": 2025,
       "rating": "6.5",
       "votes": "8823",
-      "ratingUpdatedAt": "2026-12-19T05:16:18.092Z"
+      "ratingUpdatedAt": "2026-12-19T06:09:50.940Z"
     },
     "series:53236": {
       "status": "ok",
@@ -1182,7 +1182,7 @@
       "itemYear": 2025,
       "rating": "7.7",
       "votes": "394",
-      "ratingUpdatedAt": "2026-12-19T05:16:18.092Z"
+      "ratingUpdatedAt": "2026-12-19T06:09:50.940Z"
     },
     "series:57638": {
       "status": "ok",
@@ -1202,7 +1202,7 @@
       "itemYear": 2025,
       "rating": "6.9",
       "votes": "665",
-      "ratingUpdatedAt": "2026-12-19T05:16:18.092Z"
+      "ratingUpdatedAt": "2026-12-19T06:09:50.940Z"
     },
     "series:58862": {
       "status": "ok",
@@ -1222,7 +1222,7 @@
       "itemYear": 2025,
       "rating": "7.9",
       "votes": "7685",
-      "ratingUpdatedAt": "2026-12-19T05:16:18.092Z"
+      "ratingUpdatedAt": "2026-12-19T06:09:50.940Z"
     },
     "series:58876": {
       "status": "ok",
@@ -1242,7 +1242,7 @@
       "itemYear": 2026,
       "rating": "6.4",
       "votes": "1151",
-      "ratingUpdatedAt": "2026-12-19T05:16:18.092Z"
+      "ratingUpdatedAt": "2026-12-19T06:09:50.940Z"
     },
     "series:58893": {
       "status": "ok",
@@ -1262,7 +1262,7 @@
       "itemYear": 2023,
       "rating": "8.1",
       "votes": "34918",
-      "ratingUpdatedAt": "2026-12-19T05:16:18.092Z"
+      "ratingUpdatedAt": "2026-12-19T06:09:50.940Z"
     },
     "series:58931": {
       "status": "ok",
@@ -1282,7 +1282,7 @@
       "itemYear": 2026,
       "rating": "7.0",
       "votes": "1168",
-      "ratingUpdatedAt": "2026-12-19T05:16:18.092Z"
+      "ratingUpdatedAt": "2026-12-19T06:09:50.940Z"
     },
     "series:58970": {
       "status": "ambiguous",
@@ -1326,7 +1326,7 @@
       "itemYear": 2026,
       "rating": "6.4",
       "votes": "3068",
-      "ratingUpdatedAt": "2026-12-19T05:16:18.092Z"
+      "ratingUpdatedAt": "2026-12-19T06:09:50.940Z"
     },
     "series:60480": {
       "status": "ok",
@@ -1346,7 +1346,7 @@
       "itemYear": 2026,
       "rating": "7.0",
       "votes": "1009",
-      "ratingUpdatedAt": "2026-12-19T05:16:18.092Z"
+      "ratingUpdatedAt": "2026-12-19T06:09:50.940Z"
     },
     "series:60487": {
       "status": "ok",
@@ -1366,7 +1366,7 @@
       "itemYear": 2026,
       "rating": "6.4",
       "votes": "563",
-      "ratingUpdatedAt": "2026-12-19T05:16:18.092Z"
+      "ratingUpdatedAt": "2026-12-19T06:09:50.940Z"
     },
     "series:60489": {
       "status": "ok",
@@ -1386,7 +1386,7 @@
       "itemYear": 2020,
       "rating": "8.0",
       "votes": "17428",
-      "ratingUpdatedAt": "2026-12-19T05:16:18.092Z"
+      "ratingUpdatedAt": "2026-12-19T06:09:50.940Z"
     },
     "series:60734": {
       "status": "ok",
@@ -1406,7 +1406,7 @@
       "itemYear": 2021,
       "rating": "8.0",
       "votes": "23116",
-      "ratingUpdatedAt": "2026-12-19T05:16:18.092Z"
+      "ratingUpdatedAt": "2026-12-19T06:09:50.940Z"
     },
     "series:60938": {
       "status": "ok",
@@ -1426,7 +1426,7 @@
       "itemYear": 2022,
       "rating": "8.2",
       "votes": "67003",
-      "ratingUpdatedAt": "2026-12-19T05:16:18.092Z"
+      "ratingUpdatedAt": "2026-12-19T06:09:50.940Z"
     },
     "series:61321": {
       "status": "ok",
@@ -1446,7 +1446,7 @@
       "itemYear": 2026,
       "rating": "6.9",
       "votes": "541",
-      "ratingUpdatedAt": "2026-12-19T05:16:18.092Z"
+      "ratingUpdatedAt": "2026-12-19T06:09:50.940Z"
     },
     "series:61391": {
       "status": "ok",
@@ -1466,7 +1466,7 @@
       "itemYear": 2026,
       "rating": "6.4",
       "votes": "80",
-      "ratingUpdatedAt": "2026-12-19T05:16:18.092Z"
+      "ratingUpdatedAt": "2026-12-19T06:09:50.940Z"
     },
     "series:62020": {
       "status": "ok",
@@ -1486,7 +1486,7 @@
       "itemYear": 2013,
       "rating": "8.0",
       "votes": "14752",
-      "ratingUpdatedAt": "2026-12-19T05:16:18.092Z"
+      "ratingUpdatedAt": "2026-12-19T06:09:50.940Z"
     },
     "series:62142": {
       "status": "ok",
@@ -1506,7 +1506,7 @@
       "itemYear": 2026,
       "rating": "8.0",
       "votes": "1320",
-      "ratingUpdatedAt": "2026-12-19T05:16:18.092Z"
+      "ratingUpdatedAt": "2026-12-19T06:09:50.940Z"
     },
     "series:62272": {
       "status": "ok",
@@ -1526,7 +1526,7 @@
       "itemYear": 2026,
       "rating": "7.6",
       "votes": "624",
-      "ratingUpdatedAt": "2026-12-19T05:16:18.092Z"
+      "ratingUpdatedAt": "2026-12-19T06:09:50.940Z"
     },
     "series:62285": {
       "status": "ok",
@@ -1546,7 +1546,7 @@
       "itemYear": 2026,
       "rating": "6.9",
       "votes": "278",
-      "ratingUpdatedAt": "2026-12-19T05:16:18.092Z"
+      "ratingUpdatedAt": "2026-12-19T06:09:50.940Z"
     },
     "series:62299": {
       "status": "ok",
@@ -1566,7 +1566,7 @@
       "itemYear": 2025,
       "rating": "7.7",
       "votes": "4462",
-      "ratingUpdatedAt": "2026-12-19T05:16:18.092Z"
+      "ratingUpdatedAt": "2026-12-19T06:09:50.940Z"
     },
     "series:62314": {
       "status": "ok",
@@ -1586,7 +1586,7 @@
       "itemYear": 2026,
       "rating": "6.6",
       "votes": "2273",
-      "ratingUpdatedAt": "2026-12-19T05:16:18.092Z"
+      "ratingUpdatedAt": "2026-12-19T06:09:50.940Z"
     },
     "series:62361": {
       "status": "ok",
@@ -1606,7 +1606,7 @@
       "itemYear": 2026,
       "rating": "7.2",
       "votes": "3979",
-      "ratingUpdatedAt": "2026-12-19T05:16:18.092Z"
+      "ratingUpdatedAt": "2026-12-19T06:09:50.940Z"
     },
     "series:62477": {
       "status": "ok",
@@ -1638,7 +1638,7 @@
       "resolvedBy": "votes",
       "rating": "6.4",
       "votes": "961",
-      "ratingUpdatedAt": "2026-12-19T05:16:18.092Z"
+      "ratingUpdatedAt": "2026-12-19T06:09:50.940Z"
     },
     "series:62878": {
       "status": "not_found",
@@ -1676,7 +1676,7 @@
       "itemYear": 2026,
       "rating": "6.5",
       "votes": "3455",
-      "ratingUpdatedAt": "2026-12-19T05:16:18.092Z"
+      "ratingUpdatedAt": "2026-12-19T06:09:50.940Z"
     },
     "series:63373": {
       "status": "ok",
@@ -1696,7 +1696,7 @@
       "itemYear": 2026,
       "rating": "7.5",
       "votes": "34109",
-      "ratingUpdatedAt": "2026-12-19T05:16:18.092Z"
+      "ratingUpdatedAt": "2026-12-19T06:09:50.940Z"
     },
     "series:63600": {
       "status": "ok",
@@ -1716,7 +1716,7 @@
       "itemYear": 2026,
       "rating": "7.0",
       "votes": "164",
-      "ratingUpdatedAt": "2026-12-19T05:16:18.092Z"
+      "ratingUpdatedAt": "2026-12-19T06:09:50.940Z"
     },
     "series:63934": {
       "status": "ok",
@@ -1736,7 +1736,7 @@
       "itemYear": 2026,
       "rating": "4.9",
       "votes": "1497",
-      "ratingUpdatedAt": "2026-12-19T05:16:18.092Z"
+      "ratingUpdatedAt": "2026-12-19T06:09:50.940Z"
     },
     "series:63942": {
       "status": "ok",
@@ -1756,7 +1756,7 @@
       "itemYear": 2026,
       "rating": "7.4",
       "votes": "12",
-      "ratingUpdatedAt": "2026-12-19T05:16:18.092Z"
+      "ratingUpdatedAt": "2026-12-19T06:09:50.940Z"
     },
     "series:64058": {
       "status": "ok",
@@ -1776,7 +1776,7 @@
       "itemYear": 2026,
       "rating": "6.7",
       "votes": "921",
-      "ratingUpdatedAt": "2026-12-19T05:16:18.092Z"
+      "ratingUpdatedAt": "2026-12-19T06:09:50.940Z"
     },
     "series:64185": {
       "status": "ok",
@@ -1796,7 +1796,7 @@
       "itemYear": 2026,
       "rating": "6.5",
       "votes": "517",
-      "ratingUpdatedAt": "2026-12-19T05:16:18.092Z"
+      "ratingUpdatedAt": "2026-12-19T06:09:50.940Z"
     },
     "series:64607": {
       "status": "ok",
@@ -1833,7 +1833,7 @@
       "itemYear": 2026,
       "rating": "6.5",
       "votes": "1281",
-      "ratingUpdatedAt": "2026-12-19T05:16:18.092Z"
+      "ratingUpdatedAt": "2026-12-19T06:09:50.940Z"
     },
     "series:57562": {
       "status": "ok",
@@ -1853,7 +1853,7 @@
       "itemYear": 2025,
       "rating": "7.2",
       "votes": "4337",
-      "ratingUpdatedAt": "2026-12-19T05:16:18.092Z"
+      "ratingUpdatedAt": "2026-12-19T06:09:50.940Z"
     },
     "series:58921": {
       "status": "ok",
@@ -1873,7 +1873,7 @@
       "itemYear": 2025,
       "rating": "8.1",
       "votes": "63",
-      "ratingUpdatedAt": "2026-12-19T05:16:18.092Z"
+      "ratingUpdatedAt": "2026-12-19T06:09:50.940Z"
     }
   }
 }

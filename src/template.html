@@ -138,9 +138,15 @@ body.col-resizing{cursor:col-resize;user-select:none}
 .lb-ratings{display:flex;gap:6px;flex-wrap:wrap}
 .lb-ratings .rchip{font-size:12px;padding:3px 8px}
 .lb-desc{font-size:13.5px;line-height:1.55;color:var(--text2)}
+.lb-details{display:grid;gap:6px;font-size:12.5px;line-height:1.45;color:var(--text2);padding-top:8px;border-top:1px solid var(--border)}
+.lb-detail b{color:var(--text);font-weight:650}
+.lb-fact{margin-top:2px;padding:8px 10px;border-radius:8px;background:var(--bg3);color:var(--text2);line-height:1.45}
 .lb-actions{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:auto;padding-top:4px;flex-wrap:wrap}
+.lb-links{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
 .lb-link{background:var(--link);color:var(--btn-text);text-decoration:none;font-size:13px;font-weight:600;padding:9px 16px;border-radius:9px;white-space:nowrap}
 .lb-link:hover{background:var(--link-hover)}
+.lb-imdb{background:var(--bg3);color:var(--text);border:1px solid var(--border2);text-decoration:none;font-size:12.5px;font-weight:600;padding:8px 12px;border-radius:9px;white-space:nowrap}
+.lb-imdb:hover{border-color:var(--link);color:var(--link)}
 .lb-navbar{display:flex;align-items:center;gap:6px}
 .lb-counter{font-size:11.5px;color:var(--text3);min-width:52px;text-align:center;font-variant-numeric:tabular-nums}
 .lb-nav{width:32px;height:32px;border-radius:8px;border:1px solid var(--border2);background:var(--bg3);color:var(--text);font-size:17px;line-height:1;cursor:pointer;font-family:inherit;display:flex;align-items:center;justify-content:center}
@@ -286,8 +292,12 @@ html{--thumb-w:64px}
       <div class="lb-genres" id="lbGenres"></div>
       <div class="lb-ratings" id="lbRatings"></div>
       <p class="lb-desc" id="lbDesc"></p>
+      <div class="lb-details" id="lbDetails" hidden></div>
       <div class="lb-actions">
-        <a class="lb-link" id="lbLink" href="#" target="_blank" rel="noopener">Смотреть на Amediateka &#8599;</a>
+        <div class="lb-links">
+          <a class="lb-link" id="lbLink" href="#" target="_blank" rel="noopener">Смотреть на Amediateka &#8599;</a>
+          <a class="lb-imdb" id="lbImdb" href="#" target="_blank" rel="noopener" hidden>IMDb &#8599;</a>
+        </div>
         <div class="lb-navbar">
           <button type="button" class="lb-nav lb-prev" aria-label="Предыдущий">&#8249;</button>
           <span class="lb-counter" id="lbCounter"></span>
@@ -322,17 +332,19 @@ rows.forEach(function(tr){
   var de=tr.querySelector('.desc-text');
   tr._title=a?a.textContent.trim():'';
   tr._desc=de?de.textContent.trim():'';
+  tr._fullDesc=tr.dataset.fullDesc||tr._desc;
   tr._orig=tr.dataset.orig||'';
   tr._countries=(tr.dataset.countries||'').split('|').filter(Boolean);
   tr._kind=tr.dataset.kind||'series';
   tr._seasons=parseInt(tr.dataset.seasons,10)||0;
+  tr._episodes=parseInt(tr.dataset.episodes,10)||0;
   tr._duration=parseInt(tr.dataset.duration,10)||0;
   tr._format=formatText(tr._kind,tr._seasons,tr._duration);
-  tr._kindFormat=kindLabel(tr._kind)+(tr._kind==='movie'?(tr._duration?' · '+durationText(tr._duration):''):(tr._seasons?' · '+tr._seasons+' '+plural(tr._seasons):''));
+  tr._kindFormat=kindLabel(tr._kind)+(tr._kind==='movie'?(tr._duration?' · '+durationText(tr._duration):''):(tr._seasons?' · '+tr._seasons+' '+plural(tr._seasons):'')+(tr._episodes?' · '+tr._episodes+' '+pluralEpisodes(tr._episodes):''));
   var im=tr.querySelector('.poster img');
   tr._full=im&&!im.classList.contains('is-placeholder')?im.getAttribute('src').replace('/200x300/','/400x600/'):'';
   if(im&&tr._full)im.setAttribute('data-full',tr._full);
-  tr._search=norm([tr._title,tr._orig,tr._desc,(tr.dataset.genres||'').split('|').join(' '),tr._countries.join(' '),tr._kindFormat,tr.dataset.year].join(' '));
+  tr._search=norm([tr._title,tr._orig,tr._desc,(tr.dataset.genres||'').split('|').join(' '),tr._countries.join(' '),tr._kindFormat,tr.dataset.year,tr.dataset.cast,tr.dataset.directors,tr.dataset.writers].join(' '));
 });
 var cardEls={};
 var sortState={col:'year',dir:'desc'};
@@ -342,6 +354,7 @@ var NUMERIC={year:1,am:1,imdb:1,kp:1,seasons:1};
 function norm(s){return String(s==null?'':s).toLowerCase().replace(/ё/g,'е').replace(/\s+/g,' ').trim()}
 function esc(s){return String(s==null?'':s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;').replace(/'/g,'&#39;')}
 function plural(n){n=Math.abs(n)%100;var n1=n%10;if(n>10&&n<20)return 'сезонов';if(n1===1)return 'сезон';if(n1>=2&&n1<=4)return 'сезона';return 'сезонов'}
+function pluralEpisodes(n){n=Math.abs(n)%100;var n1=n%10;if(n>10&&n<20)return 'серий';if(n1===1)return 'серия';if(n1>=2&&n1<=4)return 'серии';return 'серий'}
 function seasonsText(n){return n?n+' '+plural(+n):''}
 function durationText(min){if(!min)return '';var h=Math.floor(min/60),m=min%60;return h?(m?h+' ч '+m+' мин':h+' ч'):m+' мин'}
 function kindLabel(kind){return kind==='movie'?'фильм':'сериал'}
@@ -384,6 +397,19 @@ function renderRows(items){
     tr.dataset.seasons=d.seasons==null?'':String(d.seasons);
     tr.dataset.duration=d.duration==null?'':String(d.duration);
     tr.dataset.url=d.url||'';
+    tr.dataset.fullDesc=d.fullDesc||d.desc||'';
+    tr.dataset.cast=(d.cast||[]).join('|');
+    tr.dataset.directors=(d.directors||[]).join('|');
+    tr.dataset.writers=(d.writers||[]).join('|');
+    tr.dataset.studios=(d.studios||[]).join('|');
+    tr.dataset.age=d.age==null?'':String(d.age);
+    tr.dataset.episodes=d.episodes==null?'':String(d.episodes);
+    tr.dataset.amVotes=d.amVotes==null?'':String(d.amVotes);
+    tr.dataset.audio=d.audio||'';
+    tr.dataset.subs=d.subs||'';
+    tr.dataset.fact=d.fact||'';
+    tr.dataset.imdbId=d.imdbId||'';
+    tr.dataset.imdbVotes=d.imdbVotes==null?'':String(d.imdbVotes);
     tr.innerHTML='<td class="title-col"><div class="title-wrap">'+posterMarkup(d)+
       '<div class="title-info"><a href="'+esc(d.url)+'" target="_blank" rel="noopener">'+esc(d.title)+'</a>'+
       (orig?'<span class="orig-title">'+esc(orig)+'</span>':'')+
@@ -423,23 +449,42 @@ document.addEventListener('load',function(e){var t=e.target;if(t&&t.tagName==='I
 document.addEventListener('error',function(e){var t=e.target;if(t&&t.tagName==='IMG'&&t.closest('.poster'))handleImgError(t)},true);
 function initImg(img){if(img.complete){if(img.naturalWidth>0)markLoaded(img);else if(!img.getAttribute('data-stage'))handleImgError(img)}}
 
-var lb=document.getElementById('lightbox'),lbImg=document.getElementById('lbImg'),lbTitle=document.getElementById('lbTitle'),lbOrig=document.getElementById('lbOrig'),lbMeta=document.getElementById('lbMeta'),lbGenres=document.getElementById('lbGenres'),lbRatings=document.getElementById('lbRatings'),lbDesc=document.getElementById('lbDesc'),lbLink=document.getElementById('lbLink'),lbCounter=document.getElementById('lbCounter');
+var lb=document.getElementById('lightbox'),lbImg=document.getElementById('lbImg'),lbTitle=document.getElementById('lbTitle'),lbOrig=document.getElementById('lbOrig'),lbMeta=document.getElementById('lbMeta'),lbGenres=document.getElementById('lbGenres'),lbRatings=document.getElementById('lbRatings'),lbDesc=document.getElementById('lbDesc'),lbDetails=document.getElementById('lbDetails'),lbLink=document.getElementById('lbLink'),lbImdb=document.getElementById('lbImdb'),lbCounter=document.getElementById('lbCounter');
 var lbRows=[],lbIndex=-1,lastFocus=null;
 
 function ratingChip(cls,label,val){var hint=!val&&(cls==='imdb'||cls==='kp')?' title="Нет рейтинга; при сортировке используется Amediateka"':'';return '<span class="rchip '+cls+(val?'':' na')+'"'+hint+'>'+label+' '+(val?esc(val):'—')+'</span>'}
+function splitNames(v){return String(v||'').split('|').filter(Boolean).join(', ')}
+function detailRow(label,val){return val?'<p class="lb-detail"><b>'+esc(label)+':</b> '+esc(val)+'</p>':''}
 function fillLb(tr){
   var d=tr.dataset;
   var src=(tr._full||'').replace('/400x600/','/600x900/')||PLACEHOLDER;
   lbImg.src=src;lbImg.setAttribute('data-src',src);lbImg.alt='Постер: '+tr._title;
   lbTitle.textContent=tr._title;
   lbOrig.textContent=tr.dataset.orig||'';lbOrig.hidden=!tr.dataset.orig;
-  lbMeta.textContent=[d.year,tr._kindFormat,tr._countries.join(', ')].filter(Boolean).join(' · ');
+  var meta=[d.year,tr._kindFormat];
+  if(d.age)meta.push(d.age+'+');
+  if(tr._countries.length)meta.push(tr._countries.join(', '));
+  lbMeta.textContent=meta.filter(Boolean).join(' · ');
   var gt=tr.querySelector('.genre-col');
   lbGenres.innerHTML=gt?gt.innerHTML:'';
   lbRatings.innerHTML=ratingChip('am','AM',d.am)+ratingChip('imdb','IMDb',d.imdb)+ratingChip('kp','КП',d.kp);
-  lbDesc.textContent=tr._desc||'';
-  lbDesc.hidden=!tr._desc;
+  lbDesc.textContent=d.fullDesc||tr._desc||'';
+  lbDesc.hidden=!lbDesc.textContent;
+  var parts=[];
+  if(d.directors)parts.push(detailRow('Режиссёр',splitNames(d.directors)));
+  if(d.writers)parts.push(detailRow('Сценарий',splitNames(d.writers)));
+  if(d.cast)parts.push(detailRow('В ролях',splitNames(d.cast)));
+  if(d.studios)parts.push(detailRow('Студия',splitNames(d.studios)));
+  var langs=[];
+  if(d.audio)langs.push(d.audio);
+  if(d.subs)langs.push('субтитры: '+d.subs);
+  if(langs.length)parts.push(detailRow('Языки',langs.join(' · ')));
+  if(d.amVotes)parts.push(detailRow('Оценок Amediateka',Number(d.amVotes).toLocaleString('ru-RU')));
+  if(d.imdbVotes)parts.push(detailRow('Оценок IMDb',Number(d.imdbVotes).toLocaleString('ru-RU')));
+  if(d.fact)parts.push('<p class="lb-fact"><b>Знаете ли вы?</b> '+esc(d.fact)+'</p>');
+  lbDetails.innerHTML=parts.join('');lbDetails.hidden=!parts.length;
   lbLink.href=d.url||'#';
+  if(d.imdbId){lbImdb.href='https://www.imdb.com/title/'+encodeURIComponent(d.imdbId)+'/';lbImdb.hidden=false}else{lbImdb.hidden=true}
   lbCounter.textContent=(lbIndex+1)+' / '+lbRows.length;
 }
 function openLb(id){

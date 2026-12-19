@@ -162,6 +162,30 @@ const items = await pool(list, 24, async s => {
     ? (typeof s.seasons === 'number' ? s.seasons : (Array.isArray(detailSeasons) ? detailSeasons.length : null))
     : null;
   const episode = s.detail && Array.isArray(s.detail.episodes) ? s.detail.episodes[0] : null;
+  const persons = Array.isArray(s.detail && s.detail.persons) ? s.detail.persons : [];
+  const pickPersons = re => [...new Set(persons
+    .filter(p => re.test(`${p.type || ''} ${p.role || ''}`))
+    .map(p => clean(p.name))
+    .filter(Boolean))];
+  const cast = pickPersons(/(^|[^a-z])actor|акт[её]р/i).slice(0, 12);
+  const directors = pickPersons(/director|режисс[её]р/i);
+  const writers = pickPersons(/writer|сценарист/i);
+  const studios = [...new Set((s.detail && Array.isArray(s.detail.studios) ? s.detail.studios : [])
+    .map(x => clean(x.name)).filter(Boolean))];
+  const seasonList = s.detail && Array.isArray(s.detail.seasons) ? s.detail.seasons : [];
+  const episodes = s.kind === 'series'
+    ? (seasonList.reduce((sum, se) => sum + (Number(se.episodeCount) || 0), 0) || null)
+    : null;
+  const fullDesc = clean((s.detail && (s.detail.description || s.detail.shortDescription)) || s.shortDescription || '');
+  let fact = clean((s.detail && s.detail.interestingFacts) || '');
+  if (!fact && s.detail && Array.isArray(s.detail.facts)) {
+    const firstFact = s.detail.facts.find(f => f && f.text);
+    if (firstFact) fact = clean(firstFact.text);
+  }
+  const audio = clean((s.detail && s.detail.audioLanguages) || '');
+  const subs = clean((s.detail && s.detail.subtitleLanguages) || '');
+  const age = Number(s.detail && s.detail.ageRestrictions) || null;
+  const amVotes = Number(s.detail && s.detail.ratingCount) || null;
   const durationSeconds = s.kind === 'movie' && episode ? Number(episode.duration) : null;
   const duration = Number.isFinite(durationSeconds) && durationSeconds > 0 ? Math.round(durationSeconds / 60) : null;
   const published = src.publicationDate ? new Date(src.publicationDate) : null;
@@ -186,6 +210,17 @@ const items = await pool(list, 24, async s => {
     imdbId: null,
     kp: src.ratingKinopoisk ? String(src.ratingKinopoisk) : null,
     desc: clean(src.shortDescription || s.shortDescription),
+    fullDesc,
+    cast,
+    directors,
+    writers,
+    studios,
+    age,
+    episodes,
+    amVotes,
+    audio,
+    subs,
+    fact,
     poster: poster ? poster.url : null,
     posterAsset: poster ? poster.asset : null,
     addedAt

@@ -112,7 +112,7 @@ function rowHtml(d) {
   const orig = origTitle(d);
   const origHtml = orig ? `<span class="orig-title">${esc(orig)}</span>` : '';
   const genresHtml = d.genres.map(g => `<span class="genre-tag">${esc(g)}</span>`).join('');
-  return `<tr data-id="${d.id}" data-kind="${esc(d.kind)}" data-orig="${esc(orig)}" data-new="${isNew(d) ? '1' : '0'}" data-added="${esc(d.addedAt || '')}" data-genres="${esc(d.genres.join('|'))}" data-countries="${esc((d.countries || []).join('|'))}" data-year="${esc(underscore(d.year))}" data-am="${esc(d.am || '')}" data-imdb="${esc(d.imdb || '')}" data-kp="${esc(d.kp || '')}" data-seasons="${esc(underscore(d.seasons))}" data-duration="${esc(underscore(d.duration))}" data-url="${esc(d.url)}">
+  return `<tr data-id="${d.id}" data-kind="${esc(d.kind)}" data-orig="${esc(orig)}" data-new="${isNew(d) ? '1' : '0'}" data-added="${esc(d.addedAt || '')}" data-genres="${esc(d.genres.join('|'))}" data-countries="${esc((d.countries || []).join('|'))}" data-year="${esc(underscore(d.year))}" data-am="${esc(d.am || '')}" data-imdb="${esc(d.imdb || '')}" data-kp="${esc(d.kp || '')}" data-seasons="${esc(underscore(d.seasons))}" data-duration="${esc(underscore(d.duration))}" data-url="${esc(d.url)}" data-full-desc="${esc(d.fullDesc || d.desc || '')}" data-cast="${esc((d.cast || []).join('|'))}" data-directors="${esc((d.directors || []).join('|'))}" data-writers="${esc((d.writers || []).join('|'))}" data-studios="${esc((d.studios || []).join('|'))}" data-age="${esc(underscore(d.age))}" data-episodes="${esc(underscore(d.episodes))}" data-am-votes="${esc(underscore(d.amVotes))}" data-audio="${esc(d.audio || '')}" data-subs="${esc(d.subs || '')}" data-fact="${esc(d.fact || '')}" data-imdb-id="${esc(d.imdbId || '')}" data-imdb-votes="${esc(underscore(d.imdbVotes))}">
   <td class="title-col"><div class="title-wrap">
     ${posterButton(d)}
     <div class="title-info"><a href="${esc(d.url)}" target="_blank" rel="noopener">${esc(d.title)}</a>${origHtml}${descHtml}</div>
@@ -148,6 +148,17 @@ const jsonItems = items.map(d => ({
   imdbVotes: d.imdbVotes ?? null,
   kp: d.kp,
   desc: d.desc,
+  fullDesc: d.fullDesc || d.desc || '',
+  cast: d.cast || [],
+  directors: d.directors || [],
+  writers: d.writers || [],
+  studios: d.studios || [],
+  age: d.age ?? null,
+  episodes: d.episodes ?? null,
+  amVotes: d.amVotes ?? null,
+  audio: d.audio || '',
+  subs: d.subs || '',
+  fact: d.fact || '',
   poster: d.poster,
   addedAt: d.addedAt,
   isNew: isNew(d)
